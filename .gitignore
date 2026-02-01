@@ -4,3 +4,4 @@ output/
 *.mp3
 *.vtt
 .env
+yt-dlp

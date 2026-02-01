@@ -1,18 +1,35 @@
 {
-  "name": "tiktok-transcribe",
+  "name": "social-media-extractor",
   "version": "1.0.0",
-  "description": "Dead simple TikTok video transcription",
-  "main": "transcribe.js",
+  "description": "Universal social media content extraction for AI agents - supports TikTok, YouTube, Instagram",
+  "main": "src/index.js",
   "bin": {
-    "tiktok-transcribe": "./transcribe.js"
+    "smx": "./bin/smx.js"
   },
   "scripts": {
-    "transcribe": "node transcribe.js",
+    "start": "node bin/smx.js",
+    "serve": "node bin/smx.js serve",
+    "test": "node --test",
     "postinstall": "./install-ytdlp.sh"
   },
-  "keywords": ["tiktok", "transcribe", "captions", "whisper", "yt-dlp"],
+  "keywords": [
+    "social-media",
+    "tiktok",
+    "youtube",
+    "instagram",
+    "transcribe",
+    "captions",
+    "whisper",
+    "yt-dlp",
+    "ai-agent",
+    "extraction"
+  ],
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "openai": "^4.0.0"
   }
 }
