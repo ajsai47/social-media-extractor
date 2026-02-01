@@ -1,0 +1,18 @@
+{
+  "name": "tiktok-transcribe",
+  "version": "1.0.0",
+  "description": "Dead simple TikTok video transcription",
+  "main": "transcribe.js",
+  "bin": {
+    "tiktok-transcribe": "./transcribe.js"
+  },
+  "scripts": {
+    "transcribe": "node transcribe.js",
+    "postinstall": "./install-ytdlp.sh"
+  },
+  "keywords": ["tiktok", "transcribe", "captions", "whisper", "yt-dlp"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
